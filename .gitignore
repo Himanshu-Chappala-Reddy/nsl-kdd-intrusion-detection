@@ -1,0 +1,13 @@
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.coverage
+htmlcov/
+data/raw/*
+data/processed/*
+models/*.pkl
+.streamlit/secrets.toml
+.DS_Store
+Thumbs.db

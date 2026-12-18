@@ -1,0 +1,11 @@
+{
+    "Decision Tree": {
+        "accuracy": 0.7397533711852378,
+        "macro_f1": 0.508696715819107
+    },
+    "Random Forest": {
+        "accuracy": 0.7452537260468417,
+        "macro_f1": 0.5144099747817533
+    },
+    "best_model": "Random Forest"
+}
