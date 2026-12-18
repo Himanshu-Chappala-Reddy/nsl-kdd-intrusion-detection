@@ -262,3 +262,7 @@ This project is developed for educational and research purposes. It is a machine
 ## License
 
 This project is licensed under the MIT License. See the [LICENSE](LICENSE) file for details.
+
+## Dashboard Preview
+
+![NSL-KDD Intrusion Detection Dashboard](screenshots/nsl-kdd-dashboard.png)
